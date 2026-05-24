@@ -1,0 +1,41 @@
+export const facilityLocations = {
+  frinton: [
+    { id: "frinton-access", type: "beach", label: "Beach access", distanceM: 0, x: 48, y: 58, note: "Main beach point" },
+    { id: "frinton-toilets", type: "toilet", label: "Public toilets", distanceM: 120, x: 38, y: 42, note: "A short walk from the beach" },
+    { id: "frinton-cafe", type: "cafe", label: "Café", distanceM: 180, x: 68, y: 40, note: "Useful for drinks and snacks" },
+    { id: "frinton-parking", type: "parking", label: "Parking area", distanceM: 260, x: 24, y: 70, note: "May be busier after lunch" },
+    { id: "frinton-accessible", type: "accessibleRoute", label: "Easier access route", distanceM: 90, x: 55, y: 48, note: "Better for buggies" },
+  ],
+  mersea: [
+    { id: "mersea-access", type: "beach", label: "Beach access", distanceM: 0, x: 50, y: 60, note: "Main beach point" },
+    { id: "mersea-toilets", type: "toilet", label: "Public toilets", distanceM: 75, x: 44, y: 46, note: "Very close by" },
+    { id: "mersea-cafe", type: "cafe", label: "Café", distanceM: 110, x: 62, y: 43, note: "Close enough for a quick stop" },
+    { id: "mersea-parking", type: "parking", label: "Beach car park", distanceM: 210, x: 28, y: 72, note: "Queues possible on hot days" },
+    { id: "mersea-accessible", type: "accessibleRoute", label: "Easier access route", distanceM: 80, x: 54, y: 50, note: "Good for buggy access" },
+  ],
+  walton: [
+    { id: "walton-access", type: "beach", label: "Beach access", distanceM: 0, x: 45, y: 62, note: "Main beach point" },
+    { id: "walton-toilets", type: "toilet", label: "Public toilets", distanceM: 240, x: 65, y: 38, note: "Not far, but not immediate" },
+    { id: "walton-cafe", type: "cafe", label: "Café", distanceM: 180, x: 56, y: 42, note: "Near the busier area" },
+    { id: "walton-parking", type: "parking", label: "Car park", distanceM: 330, x: 24, y: 76, note: "May involve a longer walk" },
+    { id: "walton-fossils", type: "fossils", label: "Fossil interest", distanceM: 650, x: 80, y: 72, note: "Interesting, but needs supervision and tide awareness" },
+    { id: "walton-lifeguard", type: "lifeguard", label: "Lifeguard zone", distanceM: 150, x: 42, y: 48, note: "Use flags and signed bathing areas" },
+    { id: "walton-accessible", type: "accessibleRoute", label: "Easier access route", distanceM: 420, x: 30, y: 50, note: "Less convenient than other options" },
+  ],
+  southwold: [
+    { id: "southwold-access", type: "beach", label: "Beach access", distanceM: 0, x: 50, y: 60, note: "Main beach point" },
+    { id: "southwold-toilets", type: "toilet", label: "Public toilets", distanceM: 90, x: 48, y: 43, note: "Close by" },
+    { id: "southwold-cafe", type: "cafe", label: "Café", distanceM: 70, x: 62, y: 45, note: "Very convenient" },
+    { id: "southwold-parking", type: "parking", label: "Car park", distanceM: 450, x: 20, y: 76, note: "Longer walk with children" },
+    { id: "southwold-lifeguard", type: "lifeguard", label: "Lifeguard zone", distanceM: 120, x: 42, y: 48, note: "Check seasonal cover" },
+    { id: "southwold-accessible", type: "accessibleRoute", label: "Easier access route", distanceM: 95, x: 55, y: 50, note: "Reasonable for buggies" },
+  ],
+  clacton: [
+    { id: "clacton-access", type: "beach", label: "Beach access", distanceM: 0, x: 50, y: 60, note: "Main beach point" },
+    { id: "clacton-toilets", type: "toilet", label: "Public toilets", distanceM: 55, x: 43, y: 44, note: "Very close by" },
+    { id: "clacton-cafe", type: "cafe", label: "Café", distanceM: 80, x: 63, y: 43, note: "Easy refreshment stop" },
+    { id: "clacton-parking", type: "parking", label: "Car park", distanceM: 180, x: 30, y: 74, note: "Central areas fill first" },
+    { id: "clacton-lifeguard", type: "lifeguard", label: "Lifeguard zone", distanceM: 120, x: 47, y: 48, note: "Use signed areas" },
+    { id: "clacton-accessible", type: "accessibleRoute", label: "Easier access route", distanceM: 75, x: 55, y: 50, note: "Good for buggies and mobility needs" },
+  ],
+};
